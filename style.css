@@ -1,0 +1,19 @@
+.body_background{
+    background-image: url(pngtree-colorful-and-beautiful-pizza-menu-template-png-image_6461191.jpg);
+    background-color: rgb(255, 0, 128);
+    background-size: cover;
+}
+h1{
+    color:red;
+    font-size: 40px;
+}
+
+#PizzaRestro
+{
+    border-width: 10px;
+    background-color: rgb(255, 255, 255);
+    border-style: ridge;
+}
+span{
+    font-size: 20px;
+}
